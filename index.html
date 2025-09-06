@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eyob | Web3 Portfolio</title>
+  <style>
+  /* General link styles */
+a {
+  color: #ff66cc;        /* neon pink */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #ff99dd;        /* lighter pink on hover */
+  text-decoration: underline;
+}
+  .skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.skill-card {
+  background: rgba(40, 0, 40, 0.9);
+  border: 2px solid #ff66cc;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255, 102, 204, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255, 102, 204, 0.6);
+}
+
+.skill-card h3 {
+  color: #ff99dd;
+  margin-bottom: 0.5rem;
+}
+
+.skill-card p {
+  font-size: 0.95rem;
+  color: #f0f0f0;
+  line-height: 1.4;
+}
+  /* Welcome title */
+}
+  /* General link styles */
+a {
+  color: #ff66cc;        /* neon pink */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #ff99dd;        /* lighter pink on hover */
+  text-decoration: underline;
+}
+    /* Reset */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1a001a, #330033);
+      background-size: 400% 400%;
+      animation: bgAnim 20s ease infinite;
+      color: #eee;
+    }
+
+    @keyframes bgAnim {
+      0% { background-position: 0% 0%; }
+      50% { background-position: 100% 100%; }
+      100% { background-position: 0% 0%; }
+    }
+
+    .accent { color: #ff66cc; }
+
+    /* Navbar */
+    .navbar {
+      position: fixed; top:0; width:100%;
+      background: rgba(20,10,20,0.8);
+      backdrop-filter: blur(10px);
+      padding:1rem 2rem;
+      z-index:100;
+    }
+    .nav-container {
+      max-width:1100px; margin:auto;
+      display:flex; justify-content:space-between; align-items:center;
+    }
+    .logo { font-size:1.5rem; }
+    .nav-links { list-style:none; display:flex; gap:1.5rem; }
+    .nav-links a {
+      color:#eee; text-decoration:none; font-weight:500;
+      transition: color .3s;
+    }
+    .nav-links a:hover { color:#ff66cc; }
+
+    /* Hero */
+    .hero {
+      margin-top:80px; text-align:center; padding:5rem 2rem;
+    }
+    .hero h1 { font-size:2.5rem; margin-bottom:1rem; }
+    .hero p { font-size:1.2rem; margin-bottom:2rem; }
+    .btn {
+      background:#ff66cc; color:#100010; padding:0.8rem 1.5rem; border-radius:8px;
+      font-weight:bold; text-decoration:none; transition: background .3s;
+    }
+    .btn:hover { background:#ff99dd; }
+
+    /* Sections */
+    .boxed {
+      margin:2rem auto; padding:2rem; max-width:900px;
+      background: rgba(30,10,30,0.6);
+      border-radius:12px;
+      border: 1px solid #330033;
+      box-shadow: 0 0 15px rgba(255,102,204,0.2);
+      opacity:0; transform: translateY(30px);
+      transition: all .8s ease-in-out;
+    }
+    .boxed.show { opacity:1; transform: translateY(0); }
+
+    .boxed h2 {
+      font-size:2rem; margin-bottom:1.5rem; text-align:center;
+      color:#ff66cc;
+    }
+
+    /* Grid & Cards */
+    .grid {
+      display:grid; grid-template-columns:repeat(auto-fit, minmax(140px,1fr));
+      gap:1rem;
+    }
+    .card {
+      background:#220022; padding:1rem; text-align:center;
+      border-radius:8px; border:1px solid #330033;
+      transition: transform .3s, box-shadow .3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(255,102,204,0.6);
+    }
+
+    /* Footer */
+    footer {
+      text-align:center; padding:1rem; margin:2rem 0 1rem;
+      color:#999;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <h2 class="logo">Eyob<span class="accent">Web3</span></h2>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="welcome">
+  <h1>✨ Welcome to <span class="accent">Eyob Web3</span> ✨</h1>
+</section>
+<header class="hero">
+  <h1>✨ Welcome to <span class="highlight">EyobWeb3</span> ✨</h1>
+  <p>Your Web3 Community Mod · Fast Learner · Community Builder</p>
+  <a href="#contact" class="btn">Let’s Connect</a>
+</header>
+
+  <!-- About -->
+<section id="about" class="boxed">
+  <h2>📖 About Me</h2>
+  <div class="about-card">
+    <h3>👋 Hi, I’m <span class="accent">Eyob</span></h3>
+    <p>
+      A motivated Web3 enthusiast and aspiring community moderator.  
+    </p>
+    <p>
+      I work hard to <span class="accent">protect communities from spam, scam links, and FUD</span>.  
+      I’m available <span class="accent">anytime</span> to support team members, welcome newcomers, and keep the vibe positive.  
+    </p>
+    <p>
+      My goal is to build safe, fun, and engaging communities where everyone feels included.  
+      As a fast learner, I’m ready to grow with your project and add value from day one.  
+    </p>
+  </div>
+  <!-- Skills -->
+<section id="skills" class="boxed">
+  <h2>🛠 Skills</h2>
+  <div class="skills-grid">
+    
+    <div class="skill-card">
+      <h3>Community Mod</h3>
+      <p>Keeping chats safe, fun, and scam-free.</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Web3 Basics</h3>
+      <p>Knowledge of NFTs, DAOs, and DeFi culture.</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Conflict Resolution</h3>
+      <p>Calmly solving disputes and keeping peace.</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Team Collaboration</h3>
+      <p>Working with teams to grow communities.</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Member Onboarding</h3>
+      <p>Helping new users feel welcome and included.</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Experience -->
+  <section id="experience" class="boxed">
+    <h2>💼 Experience</h2>
+    <div class="card">
+      <h3>Community Mod </h3>
+      <p>Practicing moderation on Discord & Telegram: setting rules, roles, and handling spam/FUD.</p>
+    </div>
+    <div class="card">
+      <h3>Active Web3 Member</h3>
+      <p>Engaged in crypto/NFT communities—helping newbies and staying on top of Web3 trends.</p>
+    </div>
+    <div class="card">
+      <h3>Soft Skill Strengths</h3>
+      <p>Strong communication, teamwork, adaptable and eager to grow as a Web3 mod.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+ <section id="contact">
+  <h2>📩 Contact</h2>
+  <div class="card">
+    <p>📧 Email: <a href="mailto:eyobtamiru939@gmail.com">eyobtamiru939@gmail.com</a></p>
+    <p>🐦 X (Twitter): <a href="https://x.com/ebaweb3?t=oVM3oX9HAB_1zXKqDiZcUA&s=09" target="_blank">@ebaweb3</a></p>
+    <p>💬 Discord: <a class="discord-link" href="#" onclick="copyDiscord()">@ebaweb3</a></p>
+  </div>
+</section>
+
+  <footer>
+    <p>© 2025 Eyob </p>
+  </footer>
+
+  <script>
+    // Reveal on scroll animation
+    const boxes = document.querySelectorAll('.boxed');
+    function reveal() {
+      const trigger = window.innerHeight * 0.85;
+      boxes.forEach(el => {
+        if (el.getBoundingClientRect().top < trigger) {
+          el.classList.add('show');
+        }
+      });
+    }
+    window.addEventListener('scroll', reveal);
+    window.addEventListener('load', reveal);
+  </script>
+<script>
+  function copyDiscord() {
+    navigator.clipboard.writeText("ebaweb3").then(() => {
+      alert("✅ Discord username copied: e@baweb3");
+    });
+  }
+</script>
+</body>
+</html>
